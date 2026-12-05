@@ -1,0 +1,59 @@
+{
+  "nextOrderId": 1001,
+  "nextSettlementId": 501,
+  "products": [
+    {
+      "id": 1,
+      "sku": "DEMO-001",
+      "name": "Demo Rice 1kg",
+      "category": "Demo Staples",
+      "unit": "bag",
+      "hsn": "1006",
+      "price": 100,
+      "stock": 20,
+      "reserved": 0,
+      "reorderLevel": 5
+    },
+    {
+      "id": 2,
+      "sku": "DEMO-002",
+      "name": "Demo Ghee 500ml",
+      "category": "Demo Dairy",
+      "unit": "jar",
+      "hsn": "0405",
+      "price": 250,
+      "stock": 10,
+      "reserved": 0,
+      "reorderLevel": 3
+    },
+    {
+      "id": 3,
+      "sku": "DEMO-003",
+      "name": "Demo Tea 250g",
+      "category": "Demo Beverages",
+      "unit": "pkt",
+      "hsn": "0902",
+      "price": 80,
+      "stock": 15,
+      "reserved": 0,
+      "reorderLevel": 4
+    }
+  ],
+  "customers": [
+    {
+      "id": 1,
+      "name": "Demo Khata Customer",
+      "phone": "",
+      "type": "Retail",
+      "gstin": "",
+      "creditLimit": 2000,
+      "openingBalance": 0,
+      "totalBilled": 0,
+      "totalSettled": 0,
+      "balance": 0
+    }
+  ],
+  "orders": [],
+  "settlements": [],
+  "auditLog": []
+}
